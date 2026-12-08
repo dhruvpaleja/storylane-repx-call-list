@@ -1,0 +1,5 @@
+node_modules
+dist
+scanner/scan_v1.log
+scanner/recheck*
+__pycache__
